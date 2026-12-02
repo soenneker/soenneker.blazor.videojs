@@ -49,9 +49,9 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.Asyncs.Initializers" Version="11.0.151" />
         <PackageReference Include="Soenneker.Blazor.Extensions.EventCallback" Version="11.0.478" />
-        <PackageReference Include="Soenneker.Blazor.Utils.ResourceLoader" Version="11.0.1883" />
-        <PackageReference Include="Soenneker.Lepton.Suite" Version="11.0.158" />
-        <PackageReference Include="Soenneker.Utils.Json" Version="11.0.2811" />
+        <PackageReference Include="Soenneker.Blazor.Utils.ResourceLoader" Version="11.0.1884" />
+        <PackageReference Include="Soenneker.Lepton.Suite" Version="11.0.159" />
+        <PackageReference Include="Soenneker.Utils.Json" Version="11.0.2812" />
     </ItemGroup>
     <ItemGroup>
         <InternalsVisibleTo Include="Soenneker.Blazor.Videojs.TrimSmoke" />
@@ -60,6 +60,6 @@
         <PackageReference Include="Soenneker.Blazor.Extensions.IJSObjectReferences" Version="11.0.11" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.104" PrivateAssets="all" />
+        <PackageReference Include="Soenneker.Gen.Web.Minifier" Version="11.0.105" PrivateAssets="all" />
     </ItemGroup>
 </Project>
