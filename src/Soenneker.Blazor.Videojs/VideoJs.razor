@@ -120,7 +120,7 @@
     {
         Id ??= BlazorIdGenerator.New("videojs");
 
-        if (Sources != null)
+        if (Sources != null && !MatchesSnapshot(Sources, Configuration.Sources))
             Configuration.Sources = Sources.ToList();
 
         BuildEventMap();
@@ -158,6 +158,20 @@
             _poster = Configuration.Poster;
             await VideoJsInterop.SetPoster(Id!, _poster, cancellationToken: CancellationToken);
         }
+    }
+
+    private static bool MatchesSnapshot(IReadOnlyList<VideoJsSource> sources, List<VideoJsSource>? snapshot)
+    {
+        if (snapshot is null || ReferenceEquals(sources, snapshot) || sources.Count != snapshot.Count)
+            return false;
+
+        for (var i = 0; i < snapshot.Count; i++)
+        {
+            if (!ReferenceEquals(sources[i], snapshot[i]))
+                return false;
+        }
+
+        return true;
     }
 
     private static int ComputeSourcesHash(List<VideoJsSource>? sources)
